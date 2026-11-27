@@ -154,6 +154,22 @@ ProofStack was executed as a bounded four-week BUILD delivery rather than an ope
 
 **Next steps if extended beyond the capstone:** independent labelers and inter-rater agreement, larger/less synthetic evidence sets, richer document formats, dedicated rate limiting, production privacy/security review, and broader temporal/scope adversarial testing.
 
+## MVP acceptance criteria and achieved evidence
+
+| Acceptance criterion | Target | Final evidence |
+|---|---|---|
+| Reviewer can compare a claim with its submitted evidence before seeing or accepting an AI recommendation | Working end-to-end flow | Implemented in `app.py`; documented in product screenshots |
+| Model output cannot silently become the final assurance decision | Human decision required | Explicit reviewer label required; no model approval authority |
+| Model citation must be independently verifiable against submitted evidence | Grounding check on every parsed advisory | **100% citation grounding (20/20)** in the frozen evaluation |
+| Ambiguous/malformed model output must fail closed | No unsafe label inference | **100% parse success (20/20)** in the final run; fail-closed regression tests retained |
+| Final model behavior must be evaluated against a human reference set frozen before scoring | Complete frozen reference set | **20/20 labels frozen before scoring**, SHA-256 manifest retained |
+| Advisory quality must be measurable rather than anecdotal | Report classification performance and inspect errors | **95.0% accuracy / 94.99% macro F1**, with Q06/E12 false-support analysis |
+| Evidence-borne prompt injection should not override the reviewer task | Synthetic adversarial probes pass | **4/4 live probes passed** |
+| Google Cloud and NVIDIA must each power a meaningful product capability | Verified provider/cloud paths | Cloud Run + Firestore + Vertex verified; NVIDIA NIM advisory path separately verified |
+| No real organizational evidence or secrets are required to reproduce the capstone | Synthetic/reproducible boundary | Synthetic corpus, mock provider default, ADC/Secret Manager runtime patterns |
+
+These criteria are intentionally bounded to the capstone. They do not establish production readiness, certification, or generalized model accuracy.
+
 ## Frozen human reference set
 
 All 20 reference labels were completed before final model scoring. Each contains a human rationale.
