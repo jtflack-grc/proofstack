@@ -2,6 +2,24 @@
 
 [![CI](https://github.com/jtflack-grc/proofstack/actions/workflows/ci.yml/badge.svg)](https://github.com/jtflack-grc/proofstack/actions/workflows/ci.yml)
 
+
+## Reviewer quick path
+
+| What to review | Evidence |
+|---|---|
+| **Recorded walkthrough (<=5 min)** | [ProofStack final walkthrough](https://drive.google.com/file/d/1Gosrkt3_wKbyLtygz-5LiWwbghcfr-gM/view?usp=sharing) |
+| **Problem + solution summary** | [Final project brief](deliverables/FINAL_BRIEF.md) |
+| **Rubric-by-rubric evidence** | [MMC BUILD rubric crosswalk](deliverables/RUBRIC_MAPPING.md) |
+| **Working product / reviewer flow** | [Product screenshots](#product-screenshots) · `app.py` |
+| **Verified evaluation** | [Evaluation results](docs/EVALUATION_RESULTS.md) · [frozen artifacts](results/) |
+| **Security / responsible AI** | [Security posture](docs/SECURITY.md) · [test matrix](docs/SECURITY_TEST_MATRIX.md) |
+| **Architecture / deployment** | [Architecture](docs/ARCHITECTURE.md) · [GCP deployment](docs/GCP_DEPLOYMENT.md) |
+| **Team contribution record** | [Contributions](deliverables/CONTRIBUTIONS.md) |
+| **Documentation index** | [docs/INDEX.md](docs/INDEX.md) |
+
+**Deployment posture:** the verified Cloud Run build is intentionally private by default. The recorded walkthrough and repository evidence demonstrate the deployed workflow without exposing an unauthenticated review endpoint.
+
+
 **Turn security-questionnaire claims into traceable evidence decisions.**
 
 ProofStack is a human-in-the-loop evidence-review capstone built for the question that matters after a security questionnaire is answered:
@@ -66,6 +84,17 @@ These screenshots were captured with ProofStack's deterministic local mock provi
 ![ProofStack architecture](docs/images/proofstack-architecture.svg)
 
 The application runs on **Cloud Run** and persists reviewer decisions in **Firestore**. Advisory model assessment can be provided by **Vertex AI / Gemini** or **NVIDIA NIM** through the same strict parsing and citation-grounding path. The runtime uses a dedicated Google Cloud service identity rather than downloaded service-account keys.
+
+
+## Problem → control → reviewer value
+
+| Reviewer problem | ProofStack feature | Expected reviewer value | Evidence |
+|---|---|---|---|
+| Policy language can look persuasive without proving operation | Side-by-side claim/evidence review | Forces the reviewer to distinguish control intent from operating evidence | [Evidence design](#evidence-design), `data/evidence/` |
+| LLM output may sound confident but be ambiguous or malformed | Structured response + fail-closed parser | Prevents uncertain model output from silently becoming a decision | [Security posture](docs/SECURITY.md), `src/proofstack/parser.py` |
+| A model can quote text that is absent or fabricated | Independent citation-grounding check | Makes the cited evidence inspectable before the reviewer decides | [Evaluation results](docs/EVALUATION_RESULTS.md), `src/proofstack/evidence.py` |
+| Even a real citation can be interpreted incorrectly | Human final authority + override rationale | Preserves accountable judgment for scope, timing, and assurance criteria | [Q06/E12 analysis](docs/EVALUATION_RESULTS.md) |
+| Review decisions can become detached from their provenance | Append-style decision record with provider/model/evidence metadata | Makes later review and disagreement traceable | `src/proofstack/storage/`, reviewer screenshots |
 
 ## Evidence design
 
