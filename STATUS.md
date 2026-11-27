@@ -57,9 +57,9 @@ Complete:
 - Recorded and uploaded: [ProofStack 5-minute walkthrough](https://drive.google.com/file/d/1Gosrkt3_wKbyLtygz-5LiWwbghcfr-gM/view?usp=sharing)
 - Walkthrough link added to the README/submission materials
 
-## Remaining action
+## Submission status
 
-1. Complete the final MMC submission step by November 28, 2026 at 11:59 PM ET.
+Complete for the documented MMC submission process: showcase PR #5 is open to `main`, intentionally left unmerged for review, with all required artifacts and the final walkthrough linked.
 
 ## NVIDIA verification
 
