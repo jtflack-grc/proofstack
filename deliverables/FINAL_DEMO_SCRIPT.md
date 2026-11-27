@@ -1,5 +1,7 @@
 # ProofStack — Final 5-Minute Demo Script
 
+**Recorded final walkthrough:** [ProofStack video](https://drive.google.com/file/d/1Gosrkt3_wKbyLtygz-5LiWwbghcfr-gM/view?usp=sharing)
+
 **Target runtime: 4:30–4:50. Maximum allowed: 5:00.**
 
 The recording should show the working product, the reviewer journey, meaningful Google Cloud + NVIDIA use, evidence of value, impact/context, and the key learning.
@@ -92,7 +94,7 @@ AI can accelerate review. **It should not silently become the reviewer.**
 
 ## Recording checklist
 
-Before recording:
+Final recording completed and uploaded. The checklist below reflects the intended recording controls:
 
 - [ ] use only synthetic data
 - [ ] verify the deployed Cloud Run app loads
