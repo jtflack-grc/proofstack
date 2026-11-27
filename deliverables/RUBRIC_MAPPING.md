@@ -121,8 +121,8 @@ The repository contains the product code, sample data, test evidence, architectu
 - final recorded walkthrough, maximum 5 minutes: [ProofStack walkthrough](https://drive.google.com/file/d/1Gosrkt3_wKbyLtygz-5LiWwbghcfr-gM/view?usp=sharing)
 - walkthrough link added to README/submission
 
-**Remaining**
-- final MMC submission action
+**Submission status**
+- complete via open MMC showcase PR #5, intentionally left unmerged for review
 
 ## Final rubric posture
 
@@ -134,4 +134,4 @@ The repository contains the product code, sample data, test evidence, architectu
 | Codebase | 25% | Complete |
 | Documentation & Presentation | 10% | Complete, including recorded walkthrough |
 
-All rubric-scored product, architecture, evaluation, codebase, documentation, and presentation evidence is complete. The only remaining action is the administrative final MMC submission step.
+All rubric-scored product, architecture, evaluation, codebase, documentation, presentation, and documented submission requirements are complete. MMC showcase PR #5 remains open and intentionally unmerged for reviewer access.
