@@ -99,4 +99,4 @@
 - [x] polished final research paper uploaded
 - [x] final walkthrough recorded/uploaded — https://drive.google.com/file/d/1Gosrkt3_wKbyLtygz-5LiWwbghcfr-gM/view?usp=sharing
 - [x] final walkthrough link added to README/submission
-- [ ] final MMC submission completed
+- [x] final MMC submission completed via open showcase PR #5 (intentionally unmerged)
