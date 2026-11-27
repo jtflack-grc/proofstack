@@ -303,6 +303,6 @@ See [CONTRIBUTIONS.md](deliverables/CONTRIBUTIONS.md).
 
 The substantive build, final hardened Cloud Run deployment, post-deploy smoke test, security verification, frozen evaluation, polished deck, project brief, research paper, and MMC showcase PR are complete.
 
-**Remaining:** complete the final MMC submission step. The <=5-minute walkthrough has been recorded, uploaded, and linked in this README.
+**Submission status:** complete for the documented MMC process. PR #5 is open to `main`, intentionally unmerged for review, and the <=5-minute walkthrough is recorded, uploaded, and linked in this README.
 
 See [STATUS.md](STATUS.md).
